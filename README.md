@@ -1,14 +1,11 @@
-# SDLC Feedback
+# pmACE Feedback
 
-Customer feedback for [sdlc.work](https://sdlc.work) — the AI-powered software development platform.
+Customer feedback for pmACE — the AI-powered software development platform.
 
 ## How to Submit Feedback
 
 1. **Check existing issues** to avoid duplicates
-2. **Create a new issue** using one of our templates:
-   - **Feature Request** — suggest a new capability
-   - **Bug Report** — something isn't working as expected
-   - **Improvement** — enhance an existing feature
+2. **Create a new issue** with the **Feedback intake** template — one template for bugs, feature requests, improvements and refactors
 3. **Vote** on existing issues with a thumbs-up reaction
 
 ## What Happens Next
@@ -21,11 +18,9 @@ Our team reviews all feedback regularly. Issues may be:
 
 ## Automated Feedback
 
-Feedback submitted through the sdlc.work chat interface is automatically created as an issue here.
+Feedback submitted through the pmACE chat interface is automatically created as an issue here, labeled `customer/auto-imported`.
 
 ## Links
 
-- [sdlc.work](https://sdlc.work) — the platform
-- [Status](https://sdlc.work) — service status
-
-
+- [pmACE](https://github.com/toddjhayden/pmACE) — the repository
+- [pmace.com](https://pmace.com) — the platform
